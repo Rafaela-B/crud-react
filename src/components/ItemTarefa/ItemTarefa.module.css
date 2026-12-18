@@ -1,0 +1,66 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.editando {
+  border-color: #f59e0b;
+  background-color: #fffbeb;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.titulo {
+  font-size: 1.05rem;
+  word-break: break-word;
+}
+
+.descricao {
+  margin: 0;
+  color: #64748b;
+  word-break: break-word;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.botaoEditar,
+.botaoExcluir {
+  padding: 8px 14px;
+  font-size: 0.875rem;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botaoEditar {
+  background-color: #f59e0b;
+}
+
+.botaoEditar:hover {
+  background-color: #d97706;
+}
+
+.botaoExcluir {
+  background-color: #dc2626;
+}
+
+.botaoExcluir:hover {
+  background-color: #b91c1c;
+}

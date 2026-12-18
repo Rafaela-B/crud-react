@@ -1,0 +1,44 @@
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.contador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  font-size: 0.875rem;
+  color: #ffffff;
+  background-color: #2563eb;
+  border-radius: 999px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vazio {
+  margin: 0;
+  padding: 24px;
+  text-align: center;
+  color: #64748b;
+  background-color: #ffffff;
+  border-radius: 12px;
+}

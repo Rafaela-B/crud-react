@@ -1,0 +1,78 @@
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.titulo {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: bold;
+  color: #334155;
+}
+
+.input,
+.textarea {
+  padding: 10px 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.acoes {
+  display: flex;
+  gap: 12px;
+}
+
+.botaoPrimario,
+.botaoSecundario {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botaoPrimario {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.botaoPrimario:hover {
+  background-color: #1d4ed8;
+}
+
+.botaoSecundario {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.botaoSecundario:hover {
+  background-color: #cbd5e1;
+}
